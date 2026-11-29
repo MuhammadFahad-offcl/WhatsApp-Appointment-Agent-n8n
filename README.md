@@ -4,6 +4,22 @@ An n8n workflow that lets patients or customers book, reschedule and cancel appo
 
 This is a simple reference build that shows the architecture. It is not a hardened production system: it has no retry settings, no error workflow and no fallback reply if a step fails.
 
+## Demo
+
+- **Try it:** the booking demo on [voxflow.agency](https://voxflow.agency) shows the same idea in a browser.
+- **Watch it:** a [short screen recording](https://github.com/MuhammadFahad-offcl/Portfolio/blob/main/public/media/whatsapp-agent-demo.mp4) of the agent handling a WhatsApp booking, also shown on [my portfolio](https://muhammadfahad.vercel.app/).
+
+An illustrative conversation (invented, no real patient data):
+
+```text
+Patient:  Hi, I need an appointment with the doctor on Thursday evening.
+Agent:    Thursday has free slots at 6:00 pm, 6:20 pm and 6:40 pm. Which one suits you?
+Patient:  6:20 please. My name is Sara Khan.
+Agent:    Booked: Sara Khan, Thursday 6:20 pm. Reply "reschedule" or "cancel" any time.
+Patient:  (voice note) What are the clinic's visiting hours?
+Agent:    (voice note reply, answered from the clinic's PDF knowledge base)
+```
+
 ## How it works
 
 ```mermaid
